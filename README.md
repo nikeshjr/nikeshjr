@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" alt="GitHub stats: 612 commits, 48 PRs, 17 issues, 35 stars, 24 repos" width="49%">
-  <img src="profile/cards/languages.svg" alt="Languages: JavaScript 46.0%, TypeScript 20.0%, HTML 14.0%, CSS 12.0%, Other 8.0%" width="49%">
+  <img src="profile/cards/stats.svg" alt="GitHub stats: 179 commits, 0 PRs, 0 issues, 3 stars, 7 repos" width="49%">
+  <img src="profile/cards/languages.svg" alt="Languages: Kotlin 51.4%, JavaScript 35.1%, CSS 7.9%, TypeScript 4.8%, Other 0.7%" width="49%">
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" alt="Contributions in the last year: 694 total, current streak 3 days, longest streak 6 days" width="100%">
+  <img src="profile/cards/streak.svg" alt="Contributions in the last year: 185 total, current streak 1 days, longest streak 5 days" width="100%">
 </p>
 
 <p align="center">
@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nikeshjr/Anime_Hub"><img src="profile/cards/project-1.svg" alt="Anime_Hub: Anime collection manager with JWT auth, social features, and an admin moderation panel. (JavaScript; jwt, auth, admin)" width="49%"></a>
-  <a href="https://github.com/nikeshjr/ROAMIO"><img src="profile/cards/project-2.svg" alt="ROAMIO: Full-stack MERN app for discovering offbeat tourist destinations in India. (JavaScript; mern, react, mongodb)" width="49%"></a>
+  <a href="https://github.com/nikeshjr/Ticket-Ease"><img src="profile/cards/project-1.svg" alt="Ticket-Ease: written in Java" width="49%"></a>
+  <a href="https://github.com/nikeshjr/music-player"><img src="profile/cards/project-2.svg" alt="music-player: offline music player. written in Kotlin" width="49%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nikeshjr/Ticket-Ease"><img src="profile/cards/project-3.svg" alt="Ticket-Ease: Java service built with Maven. (Java; maven, backend)" width="49%"></a>
-  <a href="https://github.com/nikeshjr/music-player"><img src="profile/cards/project-4.svg" alt="music-player: Offline music player. (Kotlin; android, offline)" width="49%"></a>
+  <a href="https://github.com/nikeshjr/productfinder"><img src="profile/cards/project-3.svg" alt="productfinder: written in JavaScript. css, typescript, html" width="49%"></a>
+  <a href="https://github.com/nikeshjr/nestcartcp"><img src="profile/cards/project-4.svg" alt="nestcartcp: written in JavaScript. typescript, css, html" width="49%"></a>
 </p>
 
 <p align="center">
