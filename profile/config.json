@@ -1,0 +1,165 @@
+{
+  "username": "nikeshjr",
+  "name": "Nikesh",
+  "role": "Backend Developer | API Architect",
+  "tagline": "Architect first. Code second. Ship always.",
+  "location": "Madurai, India",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    {
+      "message": "feat: building real-world backend projects",
+      "when": "today"
+    },
+    {
+      "message": "learn: React.js and API performance",
+      "when": "this week"
+    },
+    {
+      "message": "ship: Ticket-Ease, a Java and Maven service",
+      "when": "last month"
+    },
+    {
+      "message": "init: started the backend journey",
+      "when": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "VS Code",
+      "icon": "vscode"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Anime_Hub",
+      "url": "https://github.com/nikeshjr/Anime_Hub",
+      "description": "Anime collection manager with JWT auth, social features, and an admin moderation panel.",
+      "language": "JavaScript",
+      "tags": [
+        "jwt",
+        "auth",
+        "admin"
+      ]
+    },
+    {
+      "name": "ROAMIO",
+      "url": "https://github.com/nikeshjr/ROAMIO",
+      "description": "Full-stack MERN app for discovering offbeat tourist destinations in India.",
+      "language": "JavaScript",
+      "tags": [
+        "mern",
+        "react",
+        "mongodb"
+      ]
+    },
+    {
+      "name": "Ticket-Ease",
+      "url": "https://github.com/nikeshjr/Ticket-Ease",
+      "description": "Java service built with Maven.",
+      "language": "Java",
+      "tags": [
+        "maven",
+        "backend"
+      ]
+    },
+    {
+      "name": "music-player",
+      "url": "https://github.com/nikeshjr/music-player",
+      "description": "Offline music player.",
+      "language": "Kotlin",
+      "tags": [
+        "android",
+        "offline"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/nikesh__jr"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/nikeshjr"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/nikesh--s/"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:nikesh06042004@gmail.com"
+    }
+  ],
+  "theme": {
+    "card": "#0A1018",
+    "border": "#1A2A3E",
+    "text": "#EAF3FC",
+    "muted": "#8CA4BF",
+    "levels": [
+      "#0F1A27",
+      "#0D2A5A",
+      "#123F9A",
+      "#1466E1",
+      "#5A9AFF"
+    ],
+    "hi": "#C7DEFF"
+  },
+  "face": {
+    "crop": {
+      "left": 0.1,
+      "top": 0.0,
+      "size": 0.9
+    },
+    "gamma": 1,
+    "cut": 0.12,
+    "detail": 0.45,
+    "invertLight": false
+  },
+  "brandLogos": false,
+  "projectsFrom": "recent"
+}
