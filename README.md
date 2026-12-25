@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/stats.svg" alt="GitHub stats: 179 commits, 0 PRs, 0 issues, 3 stars, 7 repos" width="49%">
+  <img src="profile/cards/stats.svg" alt="GitHub stats: 181 commits, 1 PRs, 0 issues, 3 stars, 7 repos" width="49%">
   <img src="profile/cards/languages.svg" alt="Languages: Kotlin 51.4%, JavaScript 35.1%, CSS 7.9%, TypeScript 4.8%, Other 0.7%" width="49%">
 </p>
 
 <p align="center">
-  <img src="profile/cards/streak.svg" alt="Contributions in the last year: 185 total, current streak 0 days, longest streak 5 days" width="100%">
+  <img src="profile/cards/streak.svg" alt="Contributions in the last year: 188 total, current streak 1 days, longest streak 5 days" width="100%">
 </p>
 
 <p align="center">
